@@ -1,0 +1,31 @@
+VARIABLES EPIDEMIOLÓGICAS - DEFINICIONES
+
+ID_PACIENTE: Identificador único del paciente
+EDAD: Edad en años al momento del diagnóstico
+SEXO: Sexo biológico (M: Masculino, F: Femenino)
+REGION: Región de salud donde reside el paciente
+ENFERMEDAD: Enfermedad notificada según clasificación CIE-10
+FECHA_SINTOMAS: Fecha de inicio de síntomas (YYYY-MM-DD)
+FECHA_NOTIFICACION: Fecha de notificación al sistema de vigilancia
+FECHA_DIAGNOSTICO: Fecha de confirmación diagnóstica
+SINTOMAS: Lista de síntomas presentes, separados por punto y coma
+TEMPERATURA: Temperatura corporal en grados Celsius
+FRECUENCIA_CARDIACA: Latidos por minuto
+PRESION_SISTOLICA: Presión arterial sistólica (mmHg)
+PRESION_DIASTOLICA: Presión arterial diastólica (mmHg)
+SATURACION_OXIGENO: Saturación de oxígeno en porcentaje
+PRUEBA_REALIZADA: Indica si se realizó prueba diagnóstica
+RESULTADO_PRUEBA: Resultado de la prueba diagnóstica
+DESENLACE: Evolución del caso (Recuperado/Hospitalizado/Fallecido)
+FECHA_ALTA: Fecha de alta médica o defunción
+FACTORES_RIESGO: Factores de riesgo asociados, separados por punto y coma
+VACUNADO_COVID: Indica si el paciente estaba vacunado contra COVID-19
+VIAJE_RECIENTE: Indica si hubo viaje reciente a zona endémica
+CONTACTO_CASO: Indica si hubo contacto con caso confirmado
+
+NOTAS:
+- Los valores faltantes se representan con cadena vacía
+- Fechas en formato ISO 8601 (YYYY-MM-DD)
+- Temperaturas > 38°C indican fiebre
+- Saturación < 92% indica hipoxia
+- Toda información es simulada para fines educativos

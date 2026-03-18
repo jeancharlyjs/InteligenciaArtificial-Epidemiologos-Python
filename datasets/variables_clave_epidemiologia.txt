@@ -1,0 +1,147 @@
+VARIABLES CLAVE EN EPIDEMIOLOGÍA COMPUTACIONAL
+==============================================
+
+VARIABLES DEMOGRÁFICAS:
+-----------------------
+1. Edad
+   - Tipo: Numérica continua
+   - Rango típico: 0-120 años
+   - Importancia: Factor de riesgo para severidad
+   - Tratamiento: Agrupación por rangos (0-14, 15-64, 65+)
+
+2. Sexo
+   - Tipo: Categórica binaria
+   - Valores: M (Masculino), F (Femenino)
+   - Importancia: Diferencias en prevalencia y severidad
+   - Codificación: One-hot encoding o label encoding
+
+3. Ocupación
+   - Tipo: Categórica nominal
+   - Ejemplos: Médico, Enfermera, Estudiante, Jubilado
+   - Importancia: Exposición ocupacional, movilidad
+   - Tratamiento: Agrupación por riesgo de exposición
+
+VARIABLES CLÍNICAS:
+------------------
+4. Comorbilidades
+   - Tipo: Categórica múltiple
+   - Valores comunes: Diabetes, Hipertensión, Asma, Obesidad
+   - Importancia: Aumentan riesgo de complicaciones
+   - Tratamiento: Contar número de comorbilidades o crear dummies
+
+5. Severidad
+   - Tipo: Ordinal numérica
+   - Escala: 1 (Leve), 2 (Moderado), 3 (Grave), 4 (Crítico)
+   - Importancia: Resultado clínico principal
+   - Tratamiento: Puede usarse como regresión o clasificación
+
+6. Hospitalización
+   - Tipo: Binaria
+   - Valores: 0 (No hospitalizado), 1 (Hospitalizado)
+   - Importancia: Indicador de severidad y uso de recursos
+   - Tratamiento: Variable objetivo común para modelos
+
+VARIABLES TEMPORALES:
+--------------------
+7. Fecha
+   - Tipo: DateTime
+   - Formato: YYYY-MM-DD
+   - Importancia: Análisis de tendencias, estacionalidad
+   - Extracción: Día de la semana, mes, trimestre, año
+
+8. Días desde inicio de síntomas
+   - Tipo: Numérica discreta
+   - Rango típico: 0-30 días
+   - Importancia: Progresión de la enfermedad
+   - Tratamiento: Puede tener distribución exponencial
+
+VARIABLES AMBIENTALES:
+---------------------
+9. Temperatura
+   - Tipo: Numérica continua
+   - Rango típico: 15-40°C
+   - Importancia: Afecta supervivencia de patógenos y vectores
+   - Relación: No lineal con casos de enfermedades vectoriales
+
+10. Precipitación
+    - Tipo: Numérica continua
+    - Rango típico: 0-100 mm
+    - Importancia: Cria de mosquitos, transmisión hídrica
+    - Lag: Efecto puede aparecer con retraso (2-4 semanas)
+
+11. Humedad
+    - Tipo: Numérica continua
+    - Rango: 0-100%
+    - Importancia: Supervivencia de virus en superficies
+    - Interacción: Con temperatura para índice de calor
+
+VARIABLES DE CONTACTO:
+---------------------
+12. Tiempo de contacto
+    - Tipo: Numérica continua
+    - Rango: 0-480 minutos (8 horas)
+    - Importancia: Mayor tiempo = mayor riesgo
+    - Distribución: Sesgada a la derecha
+
+13. Distancia
+    - Tipo: Numérica continua
+    - Rango: 0-10 metros
+    - Importancia: Distancia física durante interacción
+    - Relación: Inversa con riesgo (más cerca = más riesgo)
+
+14. Tipo de contacto
+    - Tipo: Categórica nominal
+    - Valores: Trabajo, Social, Familiar, Educativo, Comercial
+    - Importancia: Diferentes niveles de intimidad y riesgo
+    - Codificación: One-hot encoding
+
+VARIABLES DE MODELADO:
+---------------------
+15. R0 (Número reproductivo básico)
+    - Tipo: Numérica continua
+    - Rango típico: 0.5-10
+    - Importancia: Capacidad de transmisión de la enfermedad
+    - Interpretación: R0 > 1 = epidemia creciente
+
+16. Tasa de ataque
+    - Tipo: Numérica continua
+    - Rango: 0-1 (0-100%)
+    - Importancia: Proporción de susceptibles que se infectan
+    - Cálculo: Casos / Población susceptible
+
+17. Período de incubación
+    - Tipo: Numérica continua
+    - Rango típico: 1-21 días
+    - Importancia: Tiempo entre exposición y síntomas
+    - Distribución: Gamma o log-normal
+
+TRANSFORMACIONES COMUNES:
+------------------------
+1. Normalización:
+   - Para: Edad, temperatura, precipitación
+   - Método: StandardScaler o MinMaxScaler
+   - Razón: Mejora convergencia de algoritmos
+
+2. Codificación:
+   - Para: Sexo, ocupación, tipo de contacto
+   - Método: One-hot encoding para modelos lineales
+   - Alternativa: Label encoding para árboles
+
+3. Ingeniería de características:
+   - Crear: Edad^2 (efecto no lineal)
+   - Crear: Interacción temperatura*humedad
+   - Extraer: Estacionalidad de fechas
+
+4. Tratamiento de valores faltantes:
+   - Numéricas: Media/mediana por grupo
+   - Categóricas: Moda o categoría "Desconocido"
+   - Considerar: Mecanismo de faltante (MCAR, MAR, MNAR)
+
+RECOMENDACIONES PARA ANÁLISIS:
+-----------------------------
+1. Siempre comenzar con estadísticas descriptivas
+2. Visualizar distribuciones de cada variable
+3. Buscar correlaciones entre variables predictoras
+4. Considerar interacciones entre variables
+5. Validar supuestos de los modelos
+6. Documentar todas las transformaciones aplicadas

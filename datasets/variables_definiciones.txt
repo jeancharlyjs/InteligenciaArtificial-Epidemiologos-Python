@@ -1,0 +1,177 @@
+# DEFINICIONES DE VARIABLES EPIDEMIOLÓGICAS
+
+## 📊 CATEGORÍAS DE VARIABLES
+
+### 1. VARIABLES DEMOGRÁFICAS
+- **edad**: Años cumplidos del individuo
+- **sexo**: Característica biológica (M/F o 1/0)
+- **region**: Área geográfica de residencia
+
+### 2. VARIABLES CLÍNICAS
+- **sintomas**: Manifestaciones clínicas de enfermedad
+- **severidad**: Grado de afectación (escalas 1-4 o 1-10)
+- **hospitalizado**: Requirió ingreso hospitalario (binario)
+- **uci**: Requirió Unidad de Cuidados Intensivos (binario)
+- **fallecido**: Resultado fatal (binario)
+
+### 3. VARIABLES LABORATORIO
+- **oxigeno_saturacion**: Porcentaje de saturación de O2 (90-100% normal)
+- **temperatura**: Temperatura corporal en °C (36.5-37.5 normal)
+- **linfocitos_count**: Recuento de linfocitos (1000-4000 células/μL normal)
+- **proteina_c_reactiva**: Marcador inflamatorio (<10 mg/L normal)
+- **d_dimero**: Marcador de coagulación (<500 ng/mL normal)
+
+### 4. VARIABLES DE FACTORES DE RIESGO
+- **imc**: Índice de Masa Corporal (kg/m²)
+  - <18.5: Bajo peso
+  - 18.5-24.9: Normal
+  - 25-29.9: Sobrepeso
+  - ≥30: Obesidad
+- **presion_arterial**: Medida en mmHg
+  - Normal: <120/<80
+  - Elevada: 120-129/<80
+  - Hipertensión: ≥130/≥80
+- **colesterol_total**: Niveles en mg/dL
+  - Deseable: <200
+  - Limítrofe: 200-239
+  - Alto: ≥240
+- **glucosa_ayunas**: Niveles en mg/dL
+  - Normal: <100
+  - Prediabetes: 100-125
+  - Diabetes: ≥126
+
+### 5. VARIABLES DE ESTILO DE VIDA
+- **actividad_fisica**: Nivel de ejercicio regular
+  - 1: Sedentario (<30 min/semana)
+  - 2: Moderado (30-150 min/semana)
+  - 3: Activo (>150 min/semana)
+- **fumador**: Consumo de tabaco actual
+  - 0: No fumador
+  - 1: Fumador actual
+  - 2: Exfumador
+
+### 6. VARIABLES AMBIENTALES
+- **temperatura_ambiente**: Temperatura exterior en °C
+- **precipitacion**: Lluvia en milímetros
+- **humedad_relativa**: Porcentaje de humedad en el aire
+
+---
+
+## 🎯 ESCALAS DE MEDICIÓN
+
+### 1. NOMINAL (Categóricas sin orden)
+- sexo (M/F)
+- region (Norte/Sur/Este/Oeste/Centro)
+- comorbilidades (lista de enfermedades)
+
+### 2. ORDINAL (Categóricas con orden)
+- severidad (1=Leve, 2=Moderado, 3=Grave, 4=Crítico)
+- actividad_fisica (1=Baja, 2=Moderada, 3=Alta)
+
+### 3. INTERVALO (Numéricas sin cero absoluto)
+- temperatura (°C)
+- fecha (días desde referencia)
+
+### 4. RAZÓN (Numéricas con cero absoluto)
+- edad (años)
+- casos_confirmados (número)
+- imc (kg/m²)
+
+---
+
+## ⚠️ VALORES ESPECIALES
+
+### 1. VALORES FALTANTES
+- **NaN**: Valor no disponible
+- **None**: Dato no recolectado
+- **-1**: Indicador de dato faltante (en algunos sistemas)
+
+### 2. VALORES LÍMITE
+- **edad**: 0-120 años (valores fuera son errores)
+- **imc**: 10-60 kg/m² (valores fuera requieren verificación)
+- **temperatura**: 35-42 °C (valores fuera son errores médicos)
+
+### 3. VALORES IMPOSIBLES
+- **casos_negativos**: Número de casos no puede ser negativo
+- **fecha_futura**: Fecha de síntomas no puede ser en el futuro
+- **hospitalizado=0 pero uci=1**: Inconsistencia lógica
+
+---
+
+## 🔍 INTERPRETACIÓN EPIDEMIOLÓGICA
+
+### 1. TASAS E ÍNDICES
+- **Tasa de ataque**: casos_confirmados / población_expuesta
+- **Letalidad**: fallecidos / casos_confirmados
+- **Hospitalización**: hospitalizados / casos_confirmados
+
+### 2. FACTORES DE RIESGO
+- **OR (Odds Ratio)**: Razón de probabilidades entre expuestos y no expuestos
+- **RR (Riesgo Relativo)**: Razón de incidencias
+- **HR (Hazard Ratio)**: Razón de riesgos en el tiempo
+
+### 3. UMBRALES CLÍNICOS
+- **Hipoxemia**: oxigeno_saturacion < 90%
+- **Fiebre**: temperatura > 38 °C
+- **Leucopenia**: linfocitos_count < 1000 células/μL
+
+---
+
+## 📈 TRANSFORMACIONES COMUNES
+
+### 1. NORMALIZACIÓN
+- **Escala min-max**: (x - min) / (max - min)
+- **Estandarización Z-score**: (x - media) / desviación
+- **Log-transformación**: log(x+1) para datos sesgados
+
+### 2. CODIFICACIÓN
+- **One-hot encoding**: Para variables nominales
+- **Label encoding**: Para variables ordinales
+- **Target encoding**: Para variables categóricas con muchas categorías
+
+### 3. IMPUTACIÓN
+- **Media/mediana**: Para valores numéricos faltantes
+- **Moda**: Para valores categóricos faltantes
+- **KNN imputation**: Basado en vecinos más cercanos
+
+---
+
+## 🎓 EJEMPLOS DE USO EN ANÁLISIS
+
+### Ejemplo 1: Análisis de supervivencia
+```python
+# Variables necesarias
+tiempo = 'dias_sintomas'
+evento = 'fallecido'
+covariables = ['edad', 'sexo', 'comorbilidades_count']
+```
+
+### Ejemplo 2: Regresión logística
+```python
+# Variable objetivo
+y = 'diabetes_diagnosticada'
+
+# Variables predictoras
+X = ['edad', 'imc', 'glucosa_ayunas', 'diabetes_familiar']
+```
+
+### Ejemplo 3: Series temporales
+```python
+# Serie temporal
+serie = 'casos_confirmados'
+fecha = 'fecha'
+variables_exogenas = ['temperatura', 'precipitacion']
+```
+
+---
+
+## 📚 REFERENCIAS
+
+1. **OMS**: Clasificación Internacional de Enfermedades (CIE-10)
+2. **CDC**: Estándares de vigilancia epidemiológica
+3. **NIH**: Definiciones clínicas y de laboratorio
+4. **Textos de epidemiología**: Rothman, Gordis, etc.
+
+---
+
+**Nota**: Estas definiciones son para fines educativos en el contexto del curso. En aplicaciones reales, consultar guías clínicas actualizadas.

@@ -1,0 +1,501 @@
+id_encuestado,edad,sexo,region,nivel_educativo,ocupacion,ingreso_mensual,condiciones_cronicas,habitos,vacunado_covid,vacunado_influenza,vacunado_otras,tiene_seguro_salud,meses_ultima_consulta,calidad_vida,satisfaccion_salud
+E0001,45,F,Sur,Posgrado,Empleado público,71378,Ninguna,Fumador,True,True,True,True,15,6,7
+E0002,44,F,Oeste,Sin educación,Jubilado,18089,Ninguna,Consumo alcohol,False,False,True,True,4,5,7
+E0003,38,F,Metropolitana,Primaria,Ama de casa,13465,Ninguna,Ninguno,False,True,True,True,4,4,4
+E0004,80,F,Metropolitana,Técnico,Empleado público,39969,Ninguna,Fumador;Consumo alcohol,True,False,False,True,18,6,7
+E0005,35,M,Este,Posgrado,Estudiante,89810,Ninguna,Fumador;Dieta no saludable,True,True,True,False,0,5,7
+E0006,82,F,Oeste,Secundaria,Agricultor,17576,Ninguna,Sedentario;Dieta no saludable,True,False,False,True,15,4,8
+E0007,79,M,Este,Primaria,Ama de casa,17101,Ninguna,Dieta no saludable,True,False,False,True,20,6,4
+E0008,19,M,Central,Primaria,Jubilado,19129,Ninguna,Fumador,True,True,True,False,15,9,7
+E0009,61,F,Central,Universitario,Agricultor,56683,Depresión,Fumador,True,False,False,True,8,8,9
+E0010,72,M,Norte,Sin educación,Jubilado,19615,Obesidad,Consumo alcohol;Dieta no saludable,True,False,False,True,3,9,9
+E0011,43,F,Central,Sin educación,Jubilado,15975,Ninguna,Ninguno,True,False,False,True,12,6,4
+E0012,44,M,Central,Técnico,Agricultor,32587,Ninguna,Sedentario,True,False,True,False,10,9,4
+E0013,61,F,Norte,Primaria,Agricultor,8471,Ninguna,Fumador,True,True,True,False,4,8,8
+E0014,79,M,Este,Sin educación,Empleado público,8880,Ninguna,Ninguno,True,False,False,True,21,5,7
+E0015,71,M,Metropolitana,Secundaria,Empleado privado,17772,Depresión,Sedentario,True,False,True,True,4,9,5
+E0016,84,M,Este,Universitario,Estudiante,74584,Ninguna,Fumador;Sedentario;Dieta no saludable,True,True,False,True,20,4,3
+E0017,60,M,Metropolitana,Secundaria,Empleado privado,25983,Ninguna,Consumo alcohol;Dieta no saludable,True,False,True,False,16,5,3
+E0018,37,M,Norte,Sin educación,Desempleado,17548,EPOC;Cáncer,Consumo alcohol;Dieta no saludable,True,False,True,True,7,4,7
+E0019,52,F,Norte,Secundaria,Ama de casa,21524,Ninguna,Consumo alcohol;Sedentario,True,True,True,False,6,5,7
+E0020,31,M,Oeste,Primaria,Estudiante,19804,Artritis,Sedentario,True,False,False,True,21,4,7
+E0021,77,M,Central,Universitario,Trabajador independiente,75168,Ninguna,Fumador,True,True,False,True,9,6,5
+E0022,65,F,Norte,Secundaria,Estudiante,19152,Enfermedad cardiovascular,Dieta no saludable,True,True,True,True,20,9,9
+E0023,29,M,Este,Primaria,Ama de casa,18689,Obesidad,Sedentario,True,True,False,True,23,5,8
+E0024,63,F,Sur,Sin educación,Desempleado,9798,Ninguna,Ninguno,True,True,True,True,3,6,8
+E0025,24,M,Oeste,Primaria,Estudiante,10077,Ninguna,Fumador,False,False,True,True,5,6,3
+E0026,77,F,Oeste,Universitario,Estudiante,46566,Depresión,Fumador;Dieta no saludable,True,True,True,True,19,6,7
+E0027,45,M,Norte,Secundaria,Jubilado,16869,Ninguna,Sedentario,True,True,True,True,8,7,5
+E0028,33,M,Norte,Técnico,Ama de casa,21443,Ninguna,Consumo alcohol;Sedentario,True,True,False,True,10,8,3
+E0029,70,M,Oeste,Técnico,Empleado privado,46986,Ninguna,Fumador,True,False,True,False,11,6,6
+E0030,81,F,Sur,Sin educación,Empleado privado,14967,Ninguna,Consumo alcohol,True,False,False,True,23,7,4
+E0031,24,M,Metropolitana,Primaria,Trabajador independiente,12722,Cáncer;Artritis,Fumador,True,False,True,True,14,8,4
+E0032,38,F,Central,Sin educación,Trabajador independiente,15093,Ninguna,Dieta no saludable,True,True,True,True,12,5,8
+E0033,83,F,Sur,Primaria,Desempleado,15825,Ninguna,Fumador,True,False,False,True,1,4,4
+E0034,49,F,Metropolitana,Primaria,Estudiante,13912,Ninguna,Ninguno,True,False,True,True,12,7,4
+E0035,43,F,Sur,Primaria,Ama de casa,12862,Ninguna,Fumador;Consumo alcohol;Sedentario,True,True,True,True,4,9,3
+E0036,49,M,Central,Primaria,Empleado público,12793,Ninguna,Consumo alcohol;Sedentario,True,True,False,True,23,4,9
+E0037,35,M,Sur,Técnico,Empleado privado,44601,Ninguna,Dieta no saludable,True,False,False,True,4,6,9
+E0038,40,F,Central,Universitario,Empleado público,88372,Ninguna,Ninguno,True,True,True,True,20,8,6
+E0039,39,M,Norte,Primaria,Empleado privado,15280,Ninguna,Dieta no saludable,False,False,True,True,7,9,8
+E0040,75,F,Este,Secundaria,Estudiante,21251,Ninguna,Ninguno,False,False,False,True,14,4,6
+E0041,72,F,Central,Técnico,Agricultor,46558,Ninguna,Fumador;Sedentario,True,True,True,True,23,9,7
+E0042,73,F,Norte,Posgrado,Jubilado,69839,Ninguna,Consumo alcohol;Dieta no saludable,True,True,True,True,20,4,5
+E0043,41,M,Sur,Posgrado,Desempleado,75964,Ninguna,Fumador;Sedentario;Dieta no saludable,True,False,True,True,6,8,9
+E0044,39,M,Metropolitana,Primaria,Empleado privado,8826,Ninguna,Fumador;Consumo alcohol;Sedentario,True,False,False,True,17,8,4
+E0045,56,F,Norte,Posgrado,Agricultor,58836,Ninguna,Fumador;Sedentario,False,False,True,True,17,8,8
+E0046,45,F,Norte,Primaria,Empleado público,14026,Ninguna,Consumo alcohol;Sedentario,True,True,False,True,23,8,3
+E0047,73,M,Sur,Primaria,Empleado privado,12508,Asma;Depresión,Fumador;Sedentario,True,True,True,False,12,4,9
+E0048,33,M,Este,Técnico,Estudiante,44501,Obesidad;Artritis,Fumador;Consumo alcohol,False,True,True,True,17,6,5
+E0049,70,F,Norte,Posgrado,Jubilado,66014,Ninguna,Fumador;Sedentario;Dieta no saludable,True,True,False,True,8,4,9
+E0050,44,M,Central,Sin educación,Trabajador independiente,9196,Ninguna,Dieta no saludable,True,False,True,True,6,6,7
+E0051,18,F,Sur,Primaria,Trabajador independiente,12236,Ninguna,Sedentario,True,False,True,True,5,5,4
+E0052,54,F,Oeste,Secundaria,Agricultor,29837,Ninguna,Ninguno,True,False,False,True,13,7,8
+E0053,82,M,Sur,Técnico,Empleado público,25431,Cáncer,Ninguno,False,False,True,True,19,9,3
+E0054,26,M,Norte,Secundaria,Empleado privado,19150,Ninguna,Fumador;Consumo alcohol,True,True,False,True,17,8,9
+E0055,36,F,Sur,Técnico,Jubilado,49024,Ninguna,Dieta no saludable,True,False,True,False,11,4,8
+E0056,25,F,Central,Primaria,Desempleado,18722,Asma;Artritis,Consumo alcohol;Dieta no saludable,True,False,True,True,7,6,9
+E0057,34,M,Oeste,Secundaria,Trabajador independiente,25802,Ninguna,Ninguno,False,True,True,True,6,6,5
+E0058,35,F,Oeste,Universitario,Estudiante,53156,Ninguna,Consumo alcohol,True,False,True,True,10,7,8
+E0059,53,F,Central,Sin educación,Ama de casa,8075,EPOC,Dieta no saludable,True,True,True,True,2,8,6
+E0060,64,F,Central,Secundaria,Desempleado,27535,Ninguna,Fumador,True,True,True,False,23,6,7
+E0061,58,M,Sur,Posgrado,Ama de casa,43091,Diabetes,Ninguno,False,True,True,True,14,4,4
+E0062,46,M,Metropolitana,Universitario,Ama de casa,32901,Obesidad,Fumador,True,False,True,True,19,6,9
+E0063,21,F,Metropolitana,Secundaria,Estudiante,23947,Ninguna,Fumador;Consumo alcohol;Sedentario,True,True,True,True,4,8,6
+E0064,31,M,Metropolitana,Técnico,Agricultor,49175,Ninguna,Sedentario,True,True,True,False,17,4,3
+E0065,75,F,Metropolitana,Universitario,Estudiante,64556,Enfermedad renal;Cáncer;Artritis;Asma,Fumador,True,True,True,True,12,8,3
+E0066,58,F,Central,Primaria,Agricultor,17795,Artritis;Hipertensión,Ninguno,True,False,True,True,0,7,8
+E0067,52,M,Central,Técnico,Estudiante,22155,Enfermedad cardiovascular;Enfermedad renal,Sedentario,True,True,True,True,4,5,7
+E0068,69,M,Metropolitana,Técnico,Empleado privado,42295,Ninguna,Dieta no saludable,True,False,True,True,5,4,7
+E0069,73,M,Central,Universitario,Empleado privado,90432,Ninguna,Ninguno,False,True,False,True,11,6,8
+E0070,78,F,Central,Sin educación,Desempleado,12032,Ninguna,Sedentario,True,True,False,True,5,8,7
+E0071,49,M,Metropolitana,Posgrado,Trabajador independiente,70449,Ninguna,Ninguno,True,True,False,True,14,5,3
+E0072,22,F,Este,Sin educación,Desempleado,19407,Ninguna,Consumo alcohol,True,True,False,True,10,6,7
+E0073,77,F,Norte,Universitario,Ama de casa,32255,Ninguna,Consumo alcohol;Sedentario;Dieta no saludable,False,False,False,True,1,6,5
+E0074,48,M,Este,Técnico,Estudiante,44330,Artritis,Sedentario;Dieta no saludable,True,False,True,False,0,7,4
+E0075,72,M,Metropolitana,Técnico,Ama de casa,21003,Ninguna,Dieta no saludable,False,False,True,True,3,5,3
+E0076,22,F,Metropolitana,Sin educación,Agricultor,18558,Hipertensión,Dieta no saludable,True,True,True,True,17,7,7
+E0077,37,M,Oeste,Posgrado,Empleado público,94751,Ninguna,Ninguno,True,True,False,True,14,8,5
+E0078,35,F,Oeste,Secundaria,Estudiante,15416,Hipertensión,Ninguno,False,True,False,True,0,4,8
+E0079,59,M,Metropolitana,Técnico,Estudiante,47723,Artritis,Ninguno,True,True,False,True,1,6,4
+E0080,74,M,Metropolitana,Universitario,Estudiante,56119,Enfermedad renal;Asma,Consumo alcohol;Sedentario;Dieta no saludable,False,True,False,True,12,5,4
+E0081,36,F,Sur,Secundaria,Trabajador independiente,27178,Obesidad,Ninguno,True,False,False,True,19,4,4
+E0082,54,M,Metropolitana,Primaria,Estudiante,18008,Ninguna,Consumo alcohol,True,False,True,True,1,9,6
+E0083,56,M,Oeste,Sin educación,Empleado privado,14125,Ninguna,Sedentario;Dieta no saludable,False,False,True,False,13,8,9
+E0084,77,M,Norte,Universitario,Desempleado,36111,Ninguna,Sedentario,True,True,False,False,0,5,9
+E0085,52,F,Metropolitana,Secundaria,Jubilado,27238,Ninguna,Fumador;Sedentario,True,False,False,True,12,5,6
+E0086,58,F,Central,Sin educación,Trabajador independiente,13148,Artritis;Enfermedad cardiovascular,Dieta no saludable,False,False,False,True,18,8,6
+E0087,30,F,Sur,Posgrado,Desempleado,46027,Ninguna,Dieta no saludable,True,True,True,True,10,8,7
+E0088,79,F,Sur,Universitario,Empleado público,95824,Ninguna,Fumador,False,False,False,True,11,9,6
+E0089,56,M,Sur,Primaria,Desempleado,16842,Asma,Fumador;Dieta no saludable,True,True,True,False,13,4,4
+E0090,82,F,Norte,Primaria,Jubilado,10185,Artritis,Ninguno,False,False,False,True,3,8,4
+E0091,31,M,Norte,Secundaria,Agricultor,22364,Ninguna,Ninguno,True,True,False,True,21,7,6
+E0092,30,F,Metropolitana,Primaria,Ama de casa,19492,Ninguna,Consumo alcohol,False,False,True,True,15,4,3
+E0093,30,M,Oeste,Sin educación,Empleado privado,9584,Ninguna,Sedentario,True,True,False,True,7,6,4
+E0094,80,F,Norte,Universitario,Empleado público,78204,Ninguna,Dieta no saludable,True,True,False,True,18,4,9
+E0095,83,F,Metropolitana,Sin educación,Trabajador independiente,12650,Ninguna,Ninguno,False,True,True,True,11,6,7
+E0096,29,F,Central,Secundaria,Desempleado,17074,Ninguna,Fumador,True,True,False,True,10,6,8
+E0097,71,M,Metropolitana,Universitario,Empleado privado,61155,EPOC,Consumo alcohol,True,False,False,True,18,8,6
+E0098,75,F,Oeste,Universitario,Desempleado,76640,Ninguna,Fumador,True,False,False,True,13,9,7
+E0099,78,F,Este,Universitario,Empleado privado,68552,Ninguna,Consumo alcohol;Dieta no saludable,False,True,True,True,4,6,9
+E0100,66,F,Oeste,Secundaria,Agricultor,22696,Ninguna,Fumador,False,False,True,True,4,9,9
+E0101,59,F,Este,Secundaria,Empleado público,27958,Asma,Ninguno,True,False,True,True,6,8,4
+E0102,18,F,Este,Primaria,Empleado privado,19273,Ninguna,Fumador;Dieta no saludable,True,False,False,False,13,4,7
+E0103,67,M,Central,Secundaria,Empleado público,17364,Ninguna,Sedentario,True,False,False,False,13,5,3
+E0104,84,F,Sur,Técnico,Ama de casa,49151,Enfermedad renal;Hipertensión;Enfermedad cardiovascular,Consumo alcohol,False,False,True,True,13,7,7
+E0105,42,M,Central,Técnico,Desempleado,35269,Ninguna,Ninguno,True,False,False,False,20,4,8
+E0106,44,F,Metropolitana,Técnico,Trabajador independiente,38748,Asma,Sedentario,True,True,False,True,5,4,7
+E0107,38,F,Oeste,Sin educación,Jubilado,13910,Ninguna,Ninguno,True,False,True,True,17,7,6
+E0108,79,F,Central,Secundaria,Trabajador independiente,21487,Ninguna,Consumo alcohol,False,True,True,True,10,8,6
+E0109,63,M,Central,Secundaria,Jubilado,27887,Enfermedad cardiovascular,Fumador;Consumo alcohol;Sedentario,True,False,True,True,18,5,4
+E0110,80,M,Central,Primaria,Desempleado,13033,Artritis,Dieta no saludable,True,False,True,True,15,4,8
+E0111,49,F,Central,Posgrado,Estudiante,77868,Ninguna,Sedentario,True,False,True,False,7,6,4
+E0112,67,F,Central,Técnico,Trabajador independiente,23027,Ninguna,Ninguno,True,False,False,True,19,5,8
+E0113,73,F,Metropolitana,Universitario,Estudiante,49494,Ninguna,Ninguno,False,False,False,True,4,7,4
+E0114,80,M,Metropolitana,Posgrado,Empleado público,66730,Ninguna,Ninguno,True,False,True,True,16,8,8
+E0115,60,M,Norte,Posgrado,Empleado privado,34066,Artritis,Consumo alcohol,True,True,False,True,5,8,7
+E0116,56,M,Metropolitana,Universitario,Desempleado,44198,Hipertensión;Enfermedad cardiovascular,Dieta no saludable,True,True,False,True,2,6,4
+E0117,83,F,Este,Secundaria,Jubilado,21444,Enfermedad cardiovascular,Fumador;Dieta no saludable,True,False,False,False,2,4,6
+E0118,78,M,Metropolitana,Técnico,Empleado público,29622,Ninguna,Fumador,False,False,True,True,5,7,6
+E0119,27,F,Este,Primaria,Desempleado,8738,Ninguna,Fumador,True,True,True,True,23,8,4
+E0120,36,M,Central,Universitario,Ama de casa,78189,Ninguna,Fumador,True,False,True,True,14,6,4
+E0121,28,M,Este,Primaria,Estudiante,18478,Artritis,Sedentario;Dieta no saludable,False,False,True,True,17,4,9
+E0122,25,F,Metropolitana,Universitario,Empleado público,83935,Ninguna,Fumador;Consumo alcohol;Sedentario;Dieta no saludable,True,False,True,True,14,6,7
+E0123,67,F,Norte,Sin educación,Ama de casa,10083,Ninguna,Ninguno,True,True,True,True,19,9,9
+E0124,69,M,Oeste,Posgrado,Empleado privado,34123,Artritis,Fumador;Dieta no saludable,False,True,False,False,10,7,4
+E0125,67,F,Central,Secundaria,Ama de casa,22675,Ninguna,Dieta no saludable,True,False,False,True,19,8,9
+E0126,18,F,Sur,Primaria,Empleado público,9939,Ninguna,Fumador;Consumo alcohol,True,True,True,True,21,5,6
+E0127,38,F,Sur,Técnico,Desempleado,23915,Asma,Dieta no saludable,True,True,True,True,13,5,3
+E0128,58,M,Norte,Técnico,Empleado público,25847,Ninguna,Ninguno,True,True,False,True,23,6,4
+E0129,56,F,Este,Sin educación,Empleado privado,8821,EPOC,Ninguno,True,False,False,True,0,4,9
+E0130,42,M,Central,Posgrado,Empleado público,47776,Artritis,Consumo alcohol,True,True,True,True,17,8,4
+E0131,46,M,Norte,Primaria,Jubilado,18128,Enfermedad cardiovascular,Consumo alcohol,False,True,True,False,20,7,7
+E0132,67,F,Oeste,Sin educación,Jubilado,19588,Ninguna,Consumo alcohol;Dieta no saludable,True,False,True,True,5,5,7
+E0133,75,F,Central,Técnico,Trabajador independiente,35139,Artritis,Dieta no saludable,True,False,True,True,8,5,3
+E0134,72,F,Este,Universitario,Estudiante,31892,Obesidad,Consumo alcohol;Sedentario;Dieta no saludable,False,True,True,True,16,8,6
+E0135,83,F,Norte,Sin educación,Empleado público,15868,Depresión,Fumador;Consumo alcohol,True,False,True,True,22,7,3
+E0136,21,F,Norte,Posgrado,Empleado privado,36449,Ninguna,Fumador;Dieta no saludable,True,False,True,True,12,5,6
+E0137,73,M,Este,Técnico,Desempleado,27370,Ninguna,Sedentario;Dieta no saludable,True,True,False,True,11,8,7
+E0138,53,F,Central,Primaria,Estudiante,13553,Ninguna,Fumador;Sedentario;Dieta no saludable,True,True,True,True,6,9,3
+E0139,29,M,Oeste,Secundaria,Ama de casa,22421,Asma,Fumador;Consumo alcohol,True,False,True,True,15,6,7
+E0140,67,F,Sur,Sin educación,Jubilado,10994,Enfermedad cardiovascular,Consumo alcohol,True,True,False,True,7,6,6
+E0141,73,M,Oeste,Primaria,Empleado público,9920,Ninguna,Fumador;Dieta no saludable,True,False,True,True,8,7,8
+E0142,37,M,Norte,Técnico,Agricultor,34445,Cáncer,Consumo alcohol;Sedentario,True,False,False,True,19,5,9
+E0143,65,F,Central,Técnico,Estudiante,29484,Ninguna,Sedentario,True,False,True,True,18,6,5
+E0144,47,F,Norte,Posgrado,Ama de casa,48069,Ninguna,Fumador,True,True,False,True,13,6,9
+E0145,55,F,Este,Secundaria,Empleado privado,24672,Artritis,Consumo alcohol;Dieta no saludable,False,False,True,True,3,7,3
+E0146,42,F,Norte,Universitario,Jubilado,43415,Ninguna,Ninguno,False,False,False,True,20,6,5
+E0147,30,F,Sur,Secundaria,Agricultor,20113,Depresión,Fumador;Sedentario,False,False,False,False,12,5,9
+E0148,74,F,Oeste,Sin educación,Ama de casa,12411,Ninguna,Ninguno,True,True,True,False,4,7,8
+E0149,55,M,Norte,Técnico,Desempleado,24409,Ninguna,Fumador;Consumo alcohol,True,True,True,True,13,7,3
+E0150,73,M,Central,Sin educación,Jubilado,9192,Ninguna,Dieta no saludable,True,True,False,True,15,7,3
+E0151,48,M,Norte,Primaria,Ama de casa,12295,Cáncer,Dieta no saludable,True,True,True,True,22,8,5
+E0152,59,M,Norte,Primaria,Agricultor,12376,Ninguna,Ninguno,True,False,True,True,10,4,8
+E0153,71,F,Central,Sin educación,Trabajador independiente,13542,Ninguna,Consumo alcohol,True,False,True,False,13,8,8
+E0154,39,F,Este,Sin educación,Jubilado,18704,Enfermedad renal,Sedentario,True,False,True,False,0,7,3
+E0155,77,F,Norte,Primaria,Desempleado,11476,Ninguna,Consumo alcohol,True,True,True,True,8,7,9
+E0156,59,F,Sur,Secundaria,Jubilado,28088,Cáncer;Enfermedad renal,Consumo alcohol,False,True,False,True,6,5,5
+E0157,36,F,Sur,Sin educación,Empleado privado,13123,Ninguna,Fumador;Sedentario;Dieta no saludable,True,True,False,True,15,6,7
+E0158,25,M,Sur,Posgrado,Estudiante,62044,Ninguna,Ninguno,True,False,False,True,9,6,3
+E0159,51,F,Sur,Sin educación,Empleado privado,8855,Ninguna,Sedentario,True,True,True,True,11,5,9
+E0160,61,F,Este,Sin educación,Empleado público,15074,Ninguna,Dieta no saludable,True,False,True,False,3,7,9
+E0161,39,F,Metropolitana,Primaria,Estudiante,8208,Obesidad,Dieta no saludable,False,False,True,True,19,5,7
+E0162,71,F,Central,Universitario,Estudiante,67621,Ninguna,Sedentario,True,False,False,False,13,9,8
+E0163,21,F,Norte,Secundaria,Jubilado,19585,Ninguna,Sedentario,True,False,True,False,6,7,9
+E0164,53,F,Norte,Secundaria,Desempleado,18122,Ninguna,Ninguno,True,True,False,False,19,7,8
+E0165,53,F,Central,Sin educación,Jubilado,15802,Ninguna,Dieta no saludable,False,True,False,True,14,7,7
+E0166,23,M,Central,Sin educación,Trabajador independiente,18123,Diabetes,Dieta no saludable,True,False,False,True,16,7,7
+E0167,35,F,Norte,Sin educación,Trabajador independiente,11913,Ninguna,Fumador,True,True,False,False,12,4,9
+E0168,60,M,Central,Secundaria,Empleado público,21008,Ninguna,Sedentario,True,True,True,True,18,6,6
+E0169,61,M,Oeste,Secundaria,Desempleado,25353,Ninguna,Sedentario,True,False,True,False,8,7,4
+E0170,78,F,Metropolitana,Posgrado,Jubilado,93147,Ninguna,Dieta no saludable,True,False,True,True,23,9,4
+E0171,50,M,Este,Primaria,Estudiante,10771,Artritis,Sedentario,False,True,True,False,10,4,9
+E0172,60,M,Este,Universitario,Empleado privado,58911,Ninguna,Fumador;Consumo alcohol,True,True,False,True,23,8,6
+E0173,29,M,Este,Primaria,Trabajador independiente,8636,Ninguna,Fumador;Sedentario,True,False,True,False,15,8,9
+E0174,74,M,Norte,Técnico,Estudiante,42180,Hipertensión,Ninguno,True,False,True,True,14,9,9
+E0175,80,M,Central,Universitario,Ama de casa,52190,Cáncer,Dieta no saludable,False,True,True,True,23,5,4
+E0176,83,M,Oeste,Universitario,Estudiante,93653,Ninguna,Dieta no saludable,True,True,False,True,14,9,3
+E0177,68,F,Sur,Universitario,Desempleado,30036,Ninguna,Fumador;Sedentario;Dieta no saludable,True,True,True,False,13,4,6
+E0178,42,M,Central,Técnico,Desempleado,39220,Ninguna,Fumador;Consumo alcohol;Dieta no saludable,True,False,False,True,21,7,3
+E0179,57,F,Central,Sin educación,Empleado público,15229,Ninguna,Fumador,True,False,False,True,1,6,4
+E0180,37,M,Metropolitana,Posgrado,Agricultor,33023,Hipertensión,Ninguno,True,True,True,True,14,6,3
+E0181,58,F,Norte,Universitario,Empleado privado,52112,Artritis,Sedentario,True,False,True,True,11,8,8
+E0182,62,F,Metropolitana,Primaria,Jubilado,10227,Ninguna,Fumador,False,False,False,False,12,9,6
+E0183,21,M,Sur,Secundaria,Agricultor,26456,Ninguna,Fumador;Sedentario;Dieta no saludable,True,False,False,True,23,5,9
+E0184,68,F,Sur,Secundaria,Estudiante,16365,Ninguna,Ninguno,True,False,True,True,19,9,5
+E0185,18,M,Oeste,Secundaria,Ama de casa,17657,Ninguna,Fumador,True,True,True,False,13,7,8
+E0186,61,M,Central,Posgrado,Empleado público,98616,Asma;EPOC,Dieta no saludable,True,True,True,True,10,8,3
+E0187,68,M,Central,Sin educación,Agricultor,17597,Ninguna,Dieta no saludable,False,True,False,False,22,6,8
+E0188,22,F,Sur,Técnico,Ama de casa,31401,Ninguna,Fumador;Dieta no saludable,False,False,False,True,18,6,6
+E0189,54,F,Sur,Sin educación,Empleado público,11275,Artritis;EPOC,Ninguno,True,True,True,True,19,7,4
+E0190,67,F,Sur,Técnico,Empleado privado,40373,Ninguna,Sedentario,True,True,True,True,7,4,5
+E0191,47,M,Norte,Universitario,Empleado público,81687,Ninguna,Ninguno,True,False,True,True,19,5,7
+E0192,78,F,Central,Secundaria,Empleado público,19778,Ninguna,Sedentario;Dieta no saludable,True,True,False,False,18,4,5
+E0193,71,F,Sur,Técnico,Agricultor,33334,Ninguna,Ninguno,True,True,True,True,15,7,6
+E0194,21,F,Sur,Posgrado,Empleado público,65851,Ninguna,Ninguno,False,True,False,True,15,8,7
+E0195,29,M,Central,Secundaria,Empleado público,17484,Ninguna,Fumador,True,False,False,True,7,4,5
+E0196,77,M,Central,Técnico,Agricultor,21157,Ninguna,Fumador;Sedentario,False,False,True,True,8,7,3
+E0197,71,M,Norte,Sin educación,Empleado privado,10021,Artritis,Ninguno,True,False,True,False,4,4,3
+E0198,28,M,Oeste,Primaria,Desempleado,13182,Ninguna,Ninguno,True,True,True,True,20,8,8
+E0199,28,F,Central,Técnico,Trabajador independiente,24909,Enfermedad cardiovascular;Asma;Hipertensión,Fumador;Sedentario,False,True,True,True,13,8,5
+E0200,51,M,Central,Técnico,Desempleado,30798,Ninguna,Ninguno,True,True,True,True,2,5,6
+E0201,72,M,Central,Secundaria,Ama de casa,17172,Artritis,Fumador;Consumo alcohol;Dieta no saludable,False,True,True,False,18,5,4
+E0202,31,F,Este,Secundaria,Empleado privado,20152,Artritis,Consumo alcohol,True,True,True,True,13,5,4
+E0203,48,F,Central,Posgrado,Desempleado,46418,Depresión;Obesidad,Ninguno,True,False,True,True,13,6,9
+E0204,38,M,Metropolitana,Primaria,Jubilado,16160,Ninguna,Fumador;Consumo alcohol,False,False,False,True,13,7,8
+E0205,27,F,Sur,Posgrado,Ama de casa,94151,Ninguna,Sedentario,True,False,True,True,6,5,6
+E0206,65,M,Metropolitana,Secundaria,Jubilado,20650,Enfermedad cardiovascular;Artritis,Ninguno,True,True,True,True,12,5,3
+E0207,56,F,Oeste,Universitario,Agricultor,81421,Ninguna,Sedentario,True,True,True,True,2,8,6
+E0208,44,F,Central,Técnico,Desempleado,41938,Ninguna,Fumador;Consumo alcohol,True,True,False,True,18,6,8
+E0209,66,M,Metropolitana,Secundaria,Trabajador independiente,22310,Ninguna,Dieta no saludable,True,False,True,True,7,6,6
+E0210,49,M,Este,Universitario,Empleado público,51302,Enfermedad renal,Consumo alcohol,True,True,True,True,14,5,3
+E0211,32,M,Este,Posgrado,Estudiante,78537,Ninguna,Fumador;Dieta no saludable,False,False,True,True,18,4,5
+E0212,62,M,Metropolitana,Técnico,Estudiante,48963,Ninguna,Fumador;Consumo alcohol;Sedentario,False,False,False,True,4,7,6
+E0213,59,M,Central,Secundaria,Empleado privado,23567,Ninguna,Fumador;Sedentario,True,True,True,True,17,9,5
+E0214,39,F,Sur,Posgrado,Empleado privado,98506,Hipertensión,Fumador;Dieta no saludable,False,False,True,False,14,5,9
+E0215,82,F,Metropolitana,Sin educación,Jubilado,12560,Ninguna,Fumador;Sedentario,True,True,False,True,20,4,4
+E0216,61,M,Metropolitana,Sin educación,Trabajador independiente,19178,Enfermedad cardiovascular,Consumo alcohol;Dieta no saludable,True,True,True,False,17,7,7
+E0217,20,M,Norte,Primaria,Trabajador independiente,14336,Ninguna,Consumo alcohol,True,True,True,True,21,7,8
+E0218,50,F,Sur,Universitario,Agricultor,77508,Ninguna,Consumo alcohol;Sedentario,True,True,False,True,8,9,6
+E0219,29,F,Norte,Técnico,Agricultor,30345,Ninguna,Ninguno,True,False,False,True,16,8,3
+E0220,38,F,Norte,Secundaria,Desempleado,22030,Ninguna,Consumo alcohol,False,True,False,True,7,6,4
+E0221,18,M,Sur,Técnico,Desempleado,34879,Asma;Obesidad,Ninguno,True,True,True,True,11,9,3
+E0222,29,F,Norte,Primaria,Desempleado,8102,Ninguna,Sedentario,False,False,False,True,19,7,9
+E0223,56,F,Central,Primaria,Jubilado,8310,Ninguna,Fumador,True,False,False,True,2,5,3
+E0224,67,F,Central,Primaria,Empleado privado,17115,Enfermedad cardiovascular,Fumador,False,True,True,True,8,9,4
+E0225,43,M,Central,Técnico,Desempleado,46618,Ninguna,Dieta no saludable,True,False,True,True,2,4,6
+E0226,70,F,Norte,Posgrado,Estudiante,39748,Ninguna,Consumo alcohol;Dieta no saludable,True,False,True,True,3,6,3
+E0227,62,M,Este,Sin educación,Jubilado,17053,EPOC,Sedentario,True,True,True,True,20,4,4
+E0228,44,M,Este,Primaria,Agricultor,19981,Ninguna,Fumador;Consumo alcohol,False,False,True,True,9,8,5
+E0229,52,F,Oeste,Posgrado,Estudiante,44181,Enfermedad renal,Sedentario;Dieta no saludable,True,True,True,True,10,7,4
+E0230,47,F,Este,Técnico,Empleado privado,29124,Obesidad,Ninguno,True,True,False,True,0,5,8
+E0231,22,F,Norte,Primaria,Empleado público,16748,Cáncer,Fumador,False,True,True,True,14,7,4
+E0232,19,M,Central,Sin educación,Empleado privado,16663,Ninguna,Dieta no saludable,True,False,True,True,20,4,8
+E0233,79,F,Central,Universitario,Trabajador independiente,73660,EPOC;Obesidad;Depresión,Consumo alcohol;Dieta no saludable,True,False,True,True,11,9,9
+E0234,46,M,Oeste,Universitario,Ama de casa,93402,Depresión,Fumador;Sedentario;Dieta no saludable,False,True,False,True,2,8,7
+E0235,30,F,Central,Primaria,Ama de casa,14303,Ninguna,Consumo alcohol;Sedentario,False,True,False,False,23,6,3
+E0236,80,F,Este,Universitario,Trabajador independiente,91100,Ninguna,Fumador;Dieta no saludable,True,False,True,True,10,8,5
+E0237,29,M,Metropolitana,Sin educación,Ama de casa,17179,Asma,Consumo alcohol,True,True,True,False,2,8,7
+E0238,81,M,Central,Sin educación,Estudiante,9247,Ninguna,Fumador;Consumo alcohol,True,False,False,True,15,4,3
+E0239,37,F,Norte,Sin educación,Trabajador independiente,16868,Obesidad,Fumador,True,True,False,True,15,8,6
+E0240,73,M,Oeste,Técnico,Estudiante,47738,Ninguna,Fumador;Sedentario,True,True,True,True,21,5,5
+E0241,30,M,Oeste,Posgrado,Ama de casa,85698,Hipertensión,Ninguno,True,False,True,True,9,4,4
+E0242,53,F,Metropolitana,Sin educación,Empleado privado,12658,Enfermedad renal,Ninguno,False,True,False,True,21,7,6
+E0243,25,F,Este,Universitario,Jubilado,74046,Cáncer,Sedentario;Dieta no saludable,True,False,True,True,19,4,9
+E0244,51,F,Oeste,Sin educación,Desempleado,18237,Ninguna,Fumador;Sedentario;Dieta no saludable,True,True,False,True,8,9,3
+E0245,58,M,Metropolitana,Secundaria,Trabajador independiente,28670,Obesidad,Fumador,True,True,True,True,9,7,7
+E0246,46,M,Sur,Primaria,Agricultor,10604,Enfermedad cardiovascular,Consumo alcohol;Dieta no saludable,False,True,False,True,21,8,6
+E0247,38,F,Oeste,Universitario,Jubilado,74602,Ninguna,Ninguno,True,False,True,True,13,7,7
+E0248,42,F,Este,Técnico,Jubilado,47663,Ninguna,Sedentario,True,False,False,True,21,6,5
+E0249,60,M,Este,Primaria,Desempleado,8062,Ninguna,Ninguno,True,False,True,True,5,8,7
+E0250,27,M,Sur,Posgrado,Ama de casa,81638,Diabetes,Consumo alcohol,False,True,True,True,19,8,9
+E0251,71,F,Metropolitana,Sin educación,Estudiante,12919,Ninguna,Ninguno,True,True,False,True,14,4,8
+E0252,33,F,Norte,Universitario,Empleado privado,50200,Ninguna,Fumador;Sedentario,True,False,False,True,3,4,4
+E0253,83,M,Oeste,Primaria,Empleado privado,19994,Asma,Consumo alcohol,False,False,True,True,7,8,8
+E0254,57,F,Metropolitana,Sin educación,Ama de casa,15727,Ninguna,Fumador,False,True,False,True,6,5,3
+E0255,84,M,Norte,Secundaria,Estudiante,28400,Obesidad,Fumador,True,False,True,False,16,5,6
+E0256,81,M,Este,Secundaria,Empleado público,17901,Obesidad,Sedentario,True,True,False,True,21,9,5
+E0257,80,M,Metropolitana,Secundaria,Empleado público,27672,Ninguna,Ninguno,True,False,False,True,10,7,4
+E0258,77,M,Central,Secundaria,Ama de casa,28610,Ninguna,Ninguno,True,False,True,True,16,9,4
+E0259,61,M,Metropolitana,Técnico,Trabajador independiente,22708,Obesidad,Ninguno,True,True,True,True,4,9,4
+E0260,34,M,Metropolitana,Primaria,Agricultor,12494,Ninguna,Fumador;Sedentario,True,True,False,True,14,7,3
+E0261,61,F,Este,Secundaria,Ama de casa,29829,Ninguna,Consumo alcohol;Dieta no saludable,False,True,True,False,9,6,3
+E0262,57,M,Central,Secundaria,Jubilado,25100,Asma,Ninguno,False,True,True,True,0,5,7
+E0263,55,F,Sur,Secundaria,Agricultor,16658,Ninguna,Consumo alcohol,True,True,False,True,18,7,5
+E0264,49,M,Norte,Secundaria,Trabajador independiente,22962,Hipertensión;Enfermedad renal,Fumador,True,False,True,True,19,8,9
+E0265,54,F,Norte,Secundaria,Estudiante,16329,Ninguna,Sedentario;Dieta no saludable,True,True,True,True,4,9,3
+E0266,69,F,Metropolitana,Técnico,Empleado privado,28426,Ninguna,Ninguno,True,True,True,True,2,7,6
+E0267,56,F,Oeste,Sin educación,Desempleado,8842,Ninguna,Fumador;Dieta no saludable,True,True,True,False,18,4,3
+E0268,31,M,Norte,Posgrado,Empleado privado,96004,Ninguna,Ninguno,False,False,True,True,3,6,3
+E0269,51,M,Oeste,Técnico,Trabajador independiente,39879,Ninguna,Fumador;Consumo alcohol,True,False,False,True,18,5,9
+E0270,29,F,Norte,Sin educación,Agricultor,14946,Ninguna,Fumador;Consumo alcohol;Sedentario;Dieta no saludable,True,True,True,True,17,7,6
+E0271,61,M,Sur,Posgrado,Trabajador independiente,64091,Depresión,Fumador,False,True,True,True,15,4,6
+E0272,26,F,Metropolitana,Primaria,Empleado público,8124,Ninguna,Ninguno,False,False,True,True,17,7,8
+E0273,56,F,Metropolitana,Posgrado,Estudiante,43121,Diabetes;EPOC;Enfermedad renal;Depresión,Consumo alcohol;Dieta no saludable,True,True,True,True,20,6,7
+E0274,65,F,Este,Sin educación,Desempleado,8630,Asma,Fumador,False,True,False,True,22,5,7
+E0275,80,F,Metropolitana,Posgrado,Agricultor,63451,Ninguna,Dieta no saludable,True,False,False,False,2,4,8
+E0276,78,M,Central,Primaria,Empleado público,10969,Ninguna,Ninguno,True,True,True,True,3,6,4
+E0277,41,F,Norte,Técnico,Estudiante,28180,Ninguna,Consumo alcohol;Sedentario,True,False,False,False,18,4,7
+E0278,83,F,Este,Técnico,Desempleado,46458,Ninguna,Ninguno,True,False,True,True,11,8,7
+E0279,47,M,Oeste,Sin educación,Jubilado,10756,Ninguna,Consumo alcohol,True,True,True,True,12,5,3
+E0280,21,F,Este,Posgrado,Agricultor,53113,Ninguna,Fumador,True,True,True,True,1,8,9
+E0281,29,F,Oeste,Primaria,Empleado público,18299,Ninguna,Ninguno,True,True,True,True,8,6,6
+E0282,69,M,Sur,Primaria,Ama de casa,16719,Ninguna,Fumador;Consumo alcohol;Dieta no saludable,False,False,True,True,10,9,8
+E0283,48,M,Norte,Posgrado,Empleado público,48432,EPOC,Fumador,False,True,True,False,14,7,9
+E0284,34,F,Metropolitana,Técnico,Trabajador independiente,46617,Ninguna,Dieta no saludable,False,False,False,True,23,5,5
+E0285,32,M,Metropolitana,Secundaria,Estudiante,25650,Artritis,Consumo alcohol;Dieta no saludable,True,False,False,False,7,6,6
+E0286,82,F,Metropolitana,Primaria,Agricultor,17496,Asma,Ninguno,False,True,False,True,5,7,5
+E0287,23,F,Este,Universitario,Agricultor,97382,Artritis,Fumador;Sedentario,True,False,True,True,14,7,4
+E0288,33,M,Metropolitana,Secundaria,Desempleado,29350,Asma,Ninguno,True,True,False,False,11,8,8
+E0289,42,M,Central,Sin educación,Desempleado,10781,Ninguna,Ninguno,True,False,False,True,2,9,6
+E0290,35,F,Oeste,Primaria,Ama de casa,19645,Enfermedad cardiovascular,Consumo alcohol,False,False,False,True,15,7,3
+E0291,77,M,Sur,Técnico,Agricultor,40565,Ninguna,Ninguno,False,True,False,False,11,4,4
+E0292,30,F,Norte,Secundaria,Empleado público,20395,Ninguna,Consumo alcohol,True,False,True,True,21,5,8
+E0293,33,F,Oeste,Posgrado,Empleado privado,51167,EPOC;Depresión,Sedentario;Dieta no saludable,True,False,True,True,15,7,9
+E0294,61,F,Este,Técnico,Agricultor,20449,Ninguna,Fumador;Consumo alcohol,False,False,False,True,19,9,3
+E0295,78,M,Metropolitana,Sin educación,Empleado privado,13373,Ninguna,Sedentario,True,False,False,True,18,9,4
+E0296,37,F,Norte,Técnico,Ama de casa,37214,Enfermedad renal,Fumador;Sedentario,True,True,False,True,16,8,9
+E0297,66,F,Este,Posgrado,Empleado público,84552,Ninguna,Ninguno,True,False,False,False,5,8,3
+E0298,48,M,Metropolitana,Universitario,Jubilado,35382,Ninguna,Consumo alcohol;Dieta no saludable,False,True,False,True,3,6,5
+E0299,62,M,Oeste,Primaria,Jubilado,15135,Ninguna,Fumador;Dieta no saludable,True,True,True,True,8,7,8
+E0300,27,M,Oeste,Sin educación,Trabajador independiente,18609,Ninguna,Ninguno,False,True,False,True,15,7,3
+E0301,65,M,Sur,Primaria,Empleado público,13927,Obesidad,Ninguno,False,True,False,True,22,9,6
+E0302,38,M,Este,Secundaria,Agricultor,28976,Ninguna,Sedentario,True,False,True,True,19,6,8
+E0303,21,F,Este,Sin educación,Agricultor,8109,Cáncer;Enfermedad renal,Fumador;Consumo alcohol;Dieta no saludable,False,False,False,True,4,7,5
+E0304,66,M,Este,Posgrado,Empleado público,64587,Artritis,Fumador,False,False,True,True,22,6,3
+E0305,30,F,Este,Técnico,Jubilado,25369,Ninguna,Sedentario;Dieta no saludable,True,True,True,True,17,9,7
+E0306,60,M,Sur,Universitario,Trabajador independiente,81255,Ninguna,Consumo alcohol;Dieta no saludable,True,True,False,True,23,7,8
+E0307,19,M,Sur,Primaria,Trabajador independiente,18918,Ninguna,Dieta no saludable,True,True,True,True,2,7,9
+E0308,43,F,Sur,Universitario,Estudiante,30747,Diabetes,Sedentario,True,False,True,False,17,5,6
+E0309,20,M,Metropolitana,Primaria,Jubilado,19923,Ninguna,Fumador,True,False,False,True,14,5,9
+E0310,80,F,Metropolitana,Posgrado,Jubilado,51868,Ninguna,Sedentario;Dieta no saludable,True,False,True,False,18,9,4
+E0311,25,M,Oeste,Técnico,Trabajador independiente,41273,Ninguna,Consumo alcohol,True,False,True,True,5,9,6
+E0312,82,M,Oeste,Posgrado,Empleado privado,86490,Ninguna,Ninguno,False,True,False,True,22,4,6
+E0313,20,M,Sur,Primaria,Agricultor,16279,Enfermedad renal;Artritis;EPOC,Fumador;Sedentario,True,True,True,False,11,9,5
+E0314,47,M,Norte,Secundaria,Ama de casa,15965,Ninguna,Ninguno,True,False,False,True,4,5,6
+E0315,28,F,Metropolitana,Universitario,Desempleado,60453,Diabetes,Ninguno,False,True,False,True,17,5,6
+E0316,43,F,Este,Secundaria,Estudiante,22236,Ninguna,Ninguno,True,False,True,True,0,7,3
+E0317,61,F,Norte,Primaria,Ama de casa,14145,Asma;Artritis,Ninguno,False,True,False,True,4,8,5
+E0318,68,F,Norte,Universitario,Estudiante,49335,Cáncer,Fumador;Dieta no saludable,True,True,True,True,12,8,5
+E0319,44,M,Metropolitana,Secundaria,Estudiante,28418,Ninguna,Consumo alcohol;Sedentario,False,True,True,True,10,4,9
+E0320,65,F,Sur,Universitario,Trabajador independiente,86442,Ninguna,Ninguno,False,False,True,True,10,5,8
+E0321,54,M,Sur,Técnico,Empleado público,35992,Ninguna,Consumo alcohol,True,True,True,False,7,4,5
+E0322,57,F,Central,Técnico,Ama de casa,47057,Ninguna,Consumo alcohol;Sedentario,True,False,True,True,11,6,5
+E0323,58,F,Este,Secundaria,Empleado privado,21587,Ninguna,Consumo alcohol,False,False,True,True,19,6,9
+E0324,35,M,Sur,Sin educación,Estudiante,8623,Hipertensión,Dieta no saludable,True,True,True,True,19,6,8
+E0325,67,M,Sur,Sin educación,Estudiante,19834,Enfermedad renal;Obesidad,Fumador;Dieta no saludable,False,True,True,True,14,5,6
+E0326,20,M,Norte,Secundaria,Desempleado,29678,Ninguna,Ninguno,False,True,True,False,10,8,8
+E0327,40,M,Central,Sin educación,Estudiante,9256,Ninguna,Sedentario,True,False,False,True,12,5,3
+E0328,26,M,Norte,Universitario,Trabajador independiente,78564,Ninguna,Sedentario,False,False,False,True,18,5,8
+E0329,75,M,Metropolitana,Secundaria,Trabajador independiente,15256,Cáncer,Consumo alcohol,True,False,True,False,17,4,3
+E0330,65,M,Norte,Posgrado,Desempleado,52994,Ninguna,Ninguno,True,True,False,True,7,7,3
+E0331,59,F,Metropolitana,Secundaria,Trabajador independiente,22047,Ninguna,Fumador;Dieta no saludable,True,False,True,True,11,6,8
+E0332,77,M,Metropolitana,Universitario,Desempleado,56559,Cáncer,Dieta no saludable,True,False,False,True,18,9,7
+E0333,44,M,Central,Técnico,Trabajador independiente,32865,Ninguna,Ninguno,False,True,False,True,22,9,3
+E0334,53,M,Oeste,Técnico,Agricultor,34989,Ninguna,Ninguno,False,True,True,True,14,6,5
+E0335,47,F,Metropolitana,Sin educación,Desempleado,13195,Asma,Dieta no saludable,True,True,False,True,5,8,4
+E0336,36,M,Este,Posgrado,Desempleado,79575,Ninguna,Fumador;Dieta no saludable,True,False,False,True,4,8,8
+E0337,80,M,Este,Secundaria,Trabajador independiente,20166,Obesidad,Consumo alcohol,True,True,True,True,1,8,7
+E0338,74,F,Este,Secundaria,Estudiante,27437,Ninguna,Consumo alcohol,True,True,False,False,16,5,8
+E0339,32,F,Metropolitana,Técnico,Empleado público,43996,Artritis,Sedentario;Dieta no saludable,False,False,False,True,7,7,5
+E0340,56,F,Sur,Sin educación,Agricultor,15695,Ninguna,Fumador;Consumo alcohol,True,False,True,True,2,7,9
+E0341,80,M,Sur,Secundaria,Empleado privado,21036,Ninguna,Ninguno,True,False,False,True,13,5,6
+E0342,28,M,Oeste,Primaria,Estudiante,12426,Diabetes,Fumador;Dieta no saludable,True,True,False,True,0,4,8
+E0343,66,M,Oeste,Sin educación,Desempleado,14848,Ninguna,Sedentario;Dieta no saludable,True,True,False,False,22,6,6
+E0344,34,M,Este,Primaria,Estudiante,9157,Hipertensión,Sedentario,False,False,False,True,10,5,9
+E0345,37,F,Norte,Secundaria,Agricultor,29143,Obesidad;EPOC,Ninguno,True,True,False,True,21,4,4
+E0346,66,F,Sur,Técnico,Jubilado,47856,Ninguna,Dieta no saludable,False,False,True,True,10,9,5
+E0347,68,F,Sur,Secundaria,Trabajador independiente,28488,Ninguna,Fumador;Sedentario,False,False,False,True,16,4,9
+E0348,62,M,Central,Posgrado,Ama de casa,74199,Enfermedad renal,Fumador;Consumo alcohol;Dieta no saludable,False,True,True,True,19,9,4
+E0349,29,M,Este,Técnico,Trabajador independiente,28800,Ninguna,Sedentario,True,False,False,True,6,5,3
+E0350,52,F,Metropolitana,Universitario,Ama de casa,54809,Ninguna,Fumador,True,True,False,True,18,9,5
+E0351,84,M,Central,Técnico,Jubilado,44545,Ninguna,Consumo alcohol;Sedentario,True,False,True,True,23,6,5
+E0352,70,M,Oeste,Secundaria,Desempleado,16915,Cáncer,Fumador;Sedentario;Dieta no saludable,True,False,False,True,13,8,8
+E0353,23,M,Central,Técnico,Agricultor,30107,Ninguna,Fumador,True,True,False,True,17,7,3
+E0354,31,M,Norte,Universitario,Estudiante,80700,Ninguna,Fumador;Consumo alcohol,True,False,False,True,9,9,9
+E0355,38,F,Sur,Sin educación,Empleado privado,15904,Enfermedad renal,Fumador;Consumo alcohol;Sedentario;Dieta no saludable,False,False,False,True,22,5,8
+E0356,63,M,Norte,Técnico,Jubilado,48603,Ninguna,Fumador;Dieta no saludable,True,False,True,True,20,9,4
+E0357,68,M,Este,Secundaria,Empleado privado,24720,Ninguna,Sedentario,True,False,False,True,0,7,7
+E0358,28,M,Oeste,Secundaria,Agricultor,23851,EPOC,Ninguno,True,True,False,True,10,7,8
+E0359,77,M,Oeste,Posgrado,Empleado público,97338,Ninguna,Sedentario,False,True,True,True,3,5,3
+E0360,69,M,Central,Técnico,Estudiante,41035,Ninguna,Ninguno,True,True,True,True,14,7,3
+E0361,49,M,Norte,Sin educación,Jubilado,9093,Ninguna,Ninguno,False,True,True,False,5,9,6
+E0362,54,M,Este,Sin educación,Ama de casa,8359,Ninguna,Ninguno,True,False,False,True,13,4,4
+E0363,34,M,Metropolitana,Universitario,Desempleado,98199,EPOC,Fumador,False,True,True,True,3,6,7
+E0364,49,F,Metropolitana,Posgrado,Jubilado,35456,Depresión,Dieta no saludable,True,False,True,True,4,7,7
+E0365,64,M,Norte,Primaria,Ama de casa,10558,EPOC,Ninguno,True,True,False,True,9,6,9
+E0366,30,M,Metropolitana,Primaria,Jubilado,19989,Ninguna,Consumo alcohol;Sedentario;Dieta no saludable,True,False,False,True,7,9,8
+E0367,60,M,Sur,Primaria,Agricultor,12110,Obesidad,Ninguno,True,False,True,True,20,5,4
+E0368,82,F,Central,Secundaria,Trabajador independiente,27115,Ninguna,Ninguno,True,False,True,False,7,6,9
+E0369,69,M,Metropolitana,Posgrado,Empleado privado,92209,Ninguna,Ninguno,True,True,True,True,0,5,8
+E0370,75,F,Oeste,Primaria,Desempleado,14228,Ninguna,Ninguno,True,True,True,True,12,6,5
+E0371,75,M,Central,Sin educación,Agricultor,15939,Ninguna,Fumador;Sedentario,True,False,True,True,7,5,3
+E0372,71,M,Central,Técnico,Desempleado,38646,Ninguna,Consumo alcohol;Sedentario;Dieta no saludable,True,True,True,True,12,8,7
+E0373,77,F,Oeste,Posgrado,Empleado público,97708,Obesidad;EPOC,Fumador;Consumo alcohol;Sedentario,True,True,False,True,15,6,3
+E0374,25,M,Oeste,Técnico,Estudiante,36033,EPOC,Dieta no saludable,True,False,True,True,21,9,3
+E0375,31,M,Central,Sin educación,Ama de casa,15236,Hipertensión,Sedentario,True,False,True,True,21,7,6
+E0376,47,M,Norte,Técnico,Empleado público,39591,Hipertensión,Fumador;Consumo alcohol;Dieta no saludable,True,True,False,True,12,4,5
+E0377,29,M,Sur,Técnico,Estudiante,48642,Ninguna,Fumador;Sedentario;Dieta no saludable,True,False,True,True,18,6,4
+E0378,19,M,Oeste,Posgrado,Trabajador independiente,75710,Ninguna,Consumo alcohol,True,False,True,True,6,7,6
+E0379,25,M,Norte,Universitario,Empleado público,34743,Ninguna,Ninguno,True,True,True,True,19,9,8
+E0380,46,F,Este,Técnico,Empleado privado,35028,Ninguna,Fumador;Consumo alcohol;Sedentario;Dieta no saludable,False,False,False,False,3,8,6
+E0381,39,F,Metropolitana,Técnico,Trabajador independiente,32790,Ninguna,Fumador,True,False,True,True,11,9,7
+E0382,83,F,Metropolitana,Universitario,Jubilado,96426,Diabetes,Dieta no saludable,True,False,True,False,9,9,5
+E0383,33,F,Oeste,Técnico,Empleado privado,33359,Ninguna,Dieta no saludable,True,True,True,True,15,7,4
+E0384,76,M,Central,Posgrado,Desempleado,39685,Asma;Artritis;EPOC;Enfermedad cardiovascular,Consumo alcohol,True,False,True,False,18,7,8
+E0385,64,F,Sur,Técnico,Trabajador independiente,34640,Ninguna,Consumo alcohol,False,False,True,True,21,7,8
+E0386,71,M,Central,Posgrado,Ama de casa,53845,Ninguna,Ninguno,False,True,True,True,6,9,5
+E0387,55,M,Sur,Posgrado,Empleado público,98029,Diabetes,Sedentario;Dieta no saludable,True,True,True,True,9,4,9
+E0388,21,M,Oeste,Técnico,Desempleado,23529,EPOC,Ninguno,True,True,False,True,8,7,6
+E0389,79,F,Metropolitana,Primaria,Desempleado,11073,Ninguna,Sedentario;Dieta no saludable,True,True,False,True,16,9,8
+E0390,29,F,Central,Primaria,Empleado público,17106,Obesidad,Consumo alcohol,False,False,True,True,4,6,3
+E0391,29,F,Metropolitana,Técnico,Jubilado,41316,Depresión;EPOC,Fumador;Consumo alcohol;Sedentario,False,True,True,True,10,8,9
+E0392,23,M,Norte,Universitario,Empleado privado,76821,Ninguna,Fumador;Consumo alcohol;Sedentario;Dieta no saludable,True,False,False,False,2,6,7
+E0393,79,M,Este,Secundaria,Agricultor,17641,Enfermedad renal,Ninguno,False,True,True,True,6,7,5
+E0394,24,M,Sur,Primaria,Empleado privado,9425,Ninguna,Fumador;Consumo alcohol;Sedentario,False,False,True,True,1,8,6
+E0395,40,M,Metropolitana,Técnico,Empleado público,23937,Cáncer,Fumador,True,False,True,True,1,9,5
+E0396,68,M,Norte,Universitario,Agricultor,77060,Obesidad,Sedentario,True,True,True,True,17,6,9
+E0397,66,F,Oeste,Universitario,Empleado público,89902,Ninguna,Fumador;Sedentario,False,False,False,True,9,4,7
+E0398,60,M,Central,Sin educación,Empleado público,9901,Ninguna,Sedentario;Dieta no saludable,False,True,False,True,13,7,4
+E0399,31,M,Este,Primaria,Trabajador independiente,19643,Artritis;Diabetes,Consumo alcohol,True,False,False,True,21,7,7
+E0400,66,M,Norte,Técnico,Empleado privado,37511,Ninguna,Ninguno,True,True,True,False,16,4,4
+E0401,34,M,Central,Universitario,Empleado público,69177,Ninguna,Fumador;Dieta no saludable,True,True,True,False,17,4,4
+E0402,73,F,Metropolitana,Técnico,Ama de casa,27530,Ninguna,Fumador,False,True,False,False,21,5,5
+E0403,18,F,Este,Técnico,Empleado privado,21196,Ninguna,Consumo alcohol;Dieta no saludable,True,False,True,True,6,4,9
+E0404,74,M,Oeste,Universitario,Ama de casa,96689,Ninguna,Consumo alcohol;Sedentario,True,True,True,True,2,5,7
+E0405,76,M,Oeste,Primaria,Estudiante,11093,Cáncer;Artritis,Ninguno,True,True,False,True,9,4,9
+E0406,32,F,Norte,Posgrado,Ama de casa,61437,Hipertensión,Dieta no saludable,True,True,False,True,4,5,8
+E0407,65,M,Este,Técnico,Empleado público,31566,Ninguna,Fumador;Consumo alcohol,False,True,True,True,13,9,4
+E0408,49,F,Central,Primaria,Ama de casa,14541,Hipertensión,Consumo alcohol;Sedentario;Dieta no saludable,True,False,True,True,17,9,6
+E0409,46,M,Metropolitana,Técnico,Trabajador independiente,47294,Ninguna,Fumador;Consumo alcohol,True,False,False,True,2,8,5
+E0410,20,F,Norte,Secundaria,Ama de casa,19556,Asma,Sedentario;Dieta no saludable,False,False,True,True,11,5,8
+E0411,72,F,Este,Secundaria,Empleado público,23978,Ninguna,Fumador;Dieta no saludable,True,False,True,False,21,8,6
+E0412,22,F,Metropolitana,Secundaria,Agricultor,25914,Obesidad,Fumador,True,True,False,True,3,4,5
+E0413,78,F,Metropolitana,Posgrado,Estudiante,75684,Enfermedad renal,Consumo alcohol,False,True,False,True,21,8,4
+E0414,31,F,Oeste,Secundaria,Empleado privado,27332,Ninguna,Sedentario,True,True,False,True,5,7,3
+E0415,79,F,Oeste,Primaria,Empleado privado,13478,Depresión;Obesidad,Fumador;Sedentario;Dieta no saludable,False,False,True,True,14,6,3
+E0416,40,M,Oeste,Primaria,Ama de casa,8237,Asma,Fumador;Sedentario;Dieta no saludable,True,True,False,True,21,4,5
+E0417,34,M,Norte,Secundaria,Trabajador independiente,22760,EPOC,Fumador;Sedentario,True,True,False,True,22,7,4
+E0418,62,F,Sur,Secundaria,Empleado privado,17610,Enfermedad cardiovascular,Fumador,True,True,True,True,10,9,7
+E0419,28,F,Metropolitana,Universitario,Jubilado,64766,Asma;Enfermedad renal,Ninguno,True,False,False,False,19,5,7
+E0420,78,M,Norte,Universitario,Desempleado,92695,Ninguna,Dieta no saludable,True,False,False,True,22,7,6
+E0421,25,F,Metropolitana,Secundaria,Agricultor,23661,Ninguna,Fumador;Sedentario;Dieta no saludable,True,False,True,True,15,9,4
+E0422,40,F,Norte,Secundaria,Ama de casa,27065,Ninguna,Ninguno,False,True,True,True,4,6,3
+E0423,55,F,Este,Sin educación,Desempleado,17896,Diabetes,Ninguno,False,True,True,False,13,9,4
+E0424,19,F,Metropolitana,Sin educación,Estudiante,15973,Ninguna,Consumo alcohol,False,False,True,True,14,8,8
+E0425,61,F,Sur,Técnico,Desempleado,40983,Ninguna,Consumo alcohol,True,False,False,True,2,5,3
+E0426,70,F,Sur,Universitario,Empleado privado,86815,EPOC,Fumador;Consumo alcohol,True,True,True,True,18,8,6
+E0427,58,F,Sur,Sin educación,Jubilado,16410,Ninguna,Ninguno,True,True,True,False,8,9,3
+E0428,41,F,Norte,Universitario,Desempleado,92227,Ninguna,Fumador;Dieta no saludable,True,True,True,True,7,4,9
+E0429,50,M,Sur,Sin educación,Trabajador independiente,8115,Ninguna,Ninguno,True,True,False,True,13,4,3
+E0430,39,M,Central,Técnico,Trabajador independiente,25869,Enfermedad renal,Ninguno,True,True,True,True,19,4,4
+E0431,52,F,Norte,Sin educación,Empleado público,15883,Hipertensión,Sedentario,True,True,False,True,6,7,6
+E0432,63,M,Metropolitana,Secundaria,Jubilado,23014,Ninguna,Fumador,True,False,True,True,16,7,6
+E0433,24,F,Este,Primaria,Estudiante,12963,EPOC,Consumo alcohol;Dieta no saludable,True,True,True,True,23,4,9
+E0434,45,M,Norte,Sin educación,Empleado público,11616,Ninguna,Consumo alcohol;Sedentario,True,True,False,False,21,8,6
+E0435,76,F,Norte,Sin educación,Agricultor,12303,Enfermedad cardiovascular,Fumador,True,False,True,False,14,4,8
+E0436,73,F,Oeste,Secundaria,Estudiante,15726,Ninguna,Ninguno,True,True,False,False,17,8,7
+E0437,56,F,Oeste,Secundaria,Ama de casa,26745,Ninguna,Ninguno,True,True,True,True,4,6,7
+E0438,67,F,Metropolitana,Primaria,Agricultor,8747,Ninguna,Dieta no saludable,False,True,False,True,15,6,5
+E0439,44,F,Metropolitana,Secundaria,Agricultor,27182,Ninguna,Consumo alcohol;Sedentario,False,False,True,True,22,8,4
+E0440,72,M,Metropolitana,Posgrado,Estudiante,49943,Depresión,Ninguno,True,False,True,True,22,8,4
+E0441,81,F,Sur,Primaria,Jubilado,9185,Artritis,Sedentario;Dieta no saludable,True,False,True,True,8,8,6
+E0442,69,M,Metropolitana,Secundaria,Agricultor,24991,Hipertensión,Sedentario;Dieta no saludable,True,True,False,True,7,8,5
+E0443,69,F,Metropolitana,Sin educación,Desempleado,12644,Obesidad,Consumo alcohol;Sedentario,True,False,True,False,1,4,5
+E0444,64,F,Este,Sin educación,Ama de casa,18519,Ninguna,Dieta no saludable,True,False,True,True,11,4,7
+E0445,82,F,Central,Técnico,Desempleado,32364,Ninguna,Ninguno,False,False,True,True,21,6,8
+E0446,45,M,Sur,Técnico,Jubilado,31785,Ninguna,Sedentario,True,False,False,True,1,5,4
+E0447,27,M,Central,Primaria,Empleado privado,12052,Cáncer,Consumo alcohol;Sedentario;Dieta no saludable,True,True,True,True,5,6,4
+E0448,24,M,Metropolitana,Secundaria,Estudiante,27403,Obesidad;Diabetes,Fumador;Consumo alcohol;Dieta no saludable,True,True,True,True,5,6,8
+E0449,55,M,Sur,Técnico,Jubilado,25779,Ninguna,Fumador,True,True,True,True,20,9,8
+E0450,38,M,Central,Primaria,Agricultor,10281,EPOC,Ninguno,True,False,True,False,15,6,8
+E0451,50,F,Este,Secundaria,Empleado público,22872,Ninguna,Fumador;Dieta no saludable,True,True,True,True,15,6,7
+E0452,40,F,Este,Secundaria,Empleado público,25293,Obesidad,Fumador,True,False,True,True,2,5,5
+E0453,20,F,Oeste,Universitario,Estudiante,70071,Depresión,Ninguno,False,False,True,True,8,9,8
+E0454,78,F,Oeste,Sin educación,Desempleado,15343,Cáncer,Sedentario;Dieta no saludable,False,False,True,True,7,6,7
+E0455,60,M,Oeste,Posgrado,Estudiante,48893,Ninguna,Dieta no saludable,True,True,True,True,11,8,9
+E0456,78,M,Sur,Primaria,Empleado público,19128,Ninguna,Ninguno,True,False,True,True,2,6,4
+E0457,59,M,Norte,Sin educación,Jubilado,12147,Ninguna,Fumador;Sedentario,True,True,True,True,8,5,5
+E0458,19,F,Sur,Primaria,Estudiante,10433,Diabetes,Consumo alcohol;Sedentario,True,True,True,True,16,8,8
+E0459,83,M,Oeste,Posgrado,Desempleado,41315,Obesidad;Enfermedad renal,Ninguno,False,True,False,True,4,4,3
+E0460,46,F,Metropolitana,Universitario,Empleado privado,57203,Depresión,Consumo alcohol,True,True,True,True,15,4,3
+E0461,30,M,Oeste,Posgrado,Empleado público,82408,Ninguna,Fumador,False,True,False,True,21,6,9
+E0462,28,M,Norte,Posgrado,Ama de casa,69377,Ninguna,Fumador;Dieta no saludable,False,False,True,True,20,5,5
+E0463,48,F,Sur,Posgrado,Desempleado,43162,Ninguna,Fumador,True,True,True,True,6,9,7
+E0464,20,F,Oeste,Posgrado,Empleado público,74182,Ninguna,Consumo alcohol;Dieta no saludable,False,False,False,True,5,4,8
+E0465,20,F,Norte,Primaria,Agricultor,18855,Hipertensión,Consumo alcohol;Sedentario,True,False,True,True,18,5,5
+E0466,83,F,Central,Primaria,Ama de casa,14572,Ninguna,Dieta no saludable,True,True,True,True,23,7,4
+E0467,27,M,Sur,Posgrado,Estudiante,52693,Ninguna,Consumo alcohol,True,True,True,True,12,4,9
+E0468,64,M,Sur,Sin educación,Desempleado,16644,Obesidad,Sedentario,True,False,False,True,6,4,5
+E0469,82,M,Sur,Sin educación,Jubilado,8625,Ninguna,Sedentario;Dieta no saludable,False,True,False,True,15,8,4
+E0470,34,M,Norte,Universitario,Agricultor,72147,Ninguna,Ninguno,True,False,False,True,16,7,7
+E0471,23,M,Metropolitana,Primaria,Desempleado,15306,Ninguna,Consumo alcohol,True,False,False,False,19,9,9
+E0472,56,M,Oeste,Técnico,Estudiante,36842,Enfermedad cardiovascular,Ninguno,False,False,False,True,11,9,3
+E0473,84,M,Norte,Secundaria,Empleado público,20968,Ninguna,Ninguno,False,False,False,True,5,5,9
+E0474,49,F,Sur,Sin educación,Empleado público,15380,Ninguna,Fumador,True,True,True,True,1,9,5
+E0475,42,M,Central,Técnico,Agricultor,24762,EPOC,Dieta no saludable,True,True,True,True,3,6,9
+E0476,24,F,Central,Universitario,Desempleado,38460,Obesidad,Dieta no saludable,False,False,True,True,12,8,8
+E0477,21,M,Oeste,Primaria,Estudiante,18264,Diabetes;Enfermedad renal,Fumador;Consumo alcohol;Sedentario,True,True,True,True,11,6,6
+E0478,52,F,Este,Técnico,Agricultor,30051,Ninguna,Ninguno,True,True,True,True,17,7,8
+E0479,23,F,Oeste,Técnico,Jubilado,42942,Ninguna,Fumador;Consumo alcohol;Dieta no saludable,True,False,False,True,8,5,3
+E0480,65,M,Oeste,Posgrado,Agricultor,53897,Ninguna,Fumador;Dieta no saludable,True,False,True,True,10,5,5
+E0481,38,M,Este,Técnico,Jubilado,21257,Diabetes,Ninguno,True,True,True,True,2,4,4
+E0482,68,F,Metropolitana,Secundaria,Desempleado,19244,Enfermedad cardiovascular,Ninguno,True,False,False,True,3,7,3
+E0483,70,M,Sur,Posgrado,Empleado privado,91743,Ninguna,Fumador;Consumo alcohol,True,False,True,True,6,7,7
+E0484,66,M,Norte,Secundaria,Empleado privado,24919,Asma,Dieta no saludable,False,False,True,True,22,4,7
+E0485,24,M,Oeste,Posgrado,Ama de casa,47179,Artritis,Consumo alcohol;Sedentario,True,True,True,True,12,4,9
+E0486,34,F,Oeste,Sin educación,Empleado público,19094,Ninguna,Sedentario,True,False,True,False,5,6,5
+E0487,37,F,Metropolitana,Secundaria,Jubilado,17349,Ninguna,Fumador;Sedentario;Dieta no saludable,True,True,False,True,4,9,8
+E0488,82,F,Central,Técnico,Empleado privado,39325,Ninguna,Consumo alcohol;Dieta no saludable,False,False,True,True,14,9,5
+E0489,49,M,Oeste,Posgrado,Empleado privado,58598,Ninguna,Ninguno,True,False,False,True,16,5,6
+E0490,76,M,Norte,Sin educación,Jubilado,10747,Obesidad,Ninguno,True,False,False,True,8,7,5
+E0491,53,F,Oeste,Primaria,Empleado público,18716,Ninguna,Dieta no saludable,True,True,False,True,19,8,9
+E0492,81,F,Metropolitana,Técnico,Estudiante,32199,Cáncer,Consumo alcohol,True,True,True,True,16,5,5
+E0493,65,F,Sur,Sin educación,Empleado privado,15522,Depresión,Consumo alcohol;Sedentario,False,True,False,True,0,5,6
+E0494,35,F,Oeste,Universitario,Empleado privado,99850,Enfermedad renal,Ninguno,True,True,True,True,5,6,7
+E0495,37,F,Sur,Universitario,Estudiante,76200,Ninguna,Ninguno,True,False,False,True,4,4,4
+E0496,70,F,Oeste,Técnico,Agricultor,26348,Diabetes,Ninguno,False,False,True,True,2,9,6
+E0497,36,M,Este,Técnico,Trabajador independiente,41332,Ninguna,Fumador;Consumo alcohol;Sedentario,True,False,False,True,6,4,6
+E0498,72,F,Central,Secundaria,Agricultor,20370,Ninguna,Consumo alcohol;Sedentario,True,True,False,True,18,4,6
+E0499,26,F,Norte,Primaria,Jubilado,18281,Ninguna,Ninguno,True,True,False,True,21,8,5
+E0500,27,F,Sur,Sin educación,Desempleado,9545,Ninguna,Dieta no saludable,True,True,False,True,3,6,5

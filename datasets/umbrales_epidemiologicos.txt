@@ -1,0 +1,45 @@
+UMBRALES EPIDEMIOLÓGICOS PARA VIGILANCIA
+
+TASA DE INCIDENCIA:
+  Baja: < 10 por 100,000 habitantes
+  Moderada: 10-50 por 100,000 habitantes
+  Alta: > 50 por 100,000 habitantes
+  Muy alta: > 100 por 100,000 habitantes
+
+TASA DE HOSPITALIZACIÓN:
+  Normal: < 5% de los casos
+  Elevada: 5-10% de los casos
+  Muy elevada: > 10% de los casos
+
+TASA DE MORTALIDAD:
+  Baja: < 1% de los casos
+  Moderada: 1-5% de los casos
+  Alta: > 5% de los casos
+
+ALERTAS POR CRECIMIENTO SEMANAL:
+  Vigilancia: > 20% de crecimiento
+  Alerta: > 50% de crecimiento
+  Brote: > 100% de crecimiento por 2 semanas consecutivas
+
+UMBRALES CLÍNICOS:
+  Fiebre: Temperatura > 38.0°C
+  Fiebre alta: Temperatura > 39.5°C
+  Hipotermia: Temperatura < 35.0°C
+  Taquicardia: Frecuencia cardíaca > 100 lpm
+  Bradicardia: Frecuencia cardíaca < 60 lpm
+  Hipotensión: Presión sistólica < 90 mmHg
+  Hipertensión: Presión sistólica > 140 mmHg
+  Hipoxia: Saturación de oxígeno < 92%
+  Hipoxia severa: Saturación de oxígeno < 85%
+
+DEFINICIÓN DE BROTE:
+  1. Aumento significativo en el número de casos respecto al esperado
+  2. Agregación temporal y espacial de casos
+  3. Identificación de fuente común o mecanismo de transmisión
+  4. Impacto en servicios de salud
+
+CRITERIOS DE NOTIFICACIÓN URGENTE:
+  - Enfermedades con potencial epidémico
+  - Casos con desenlace fatal
+  - Brotes en instituciones cerradas
+  - Eventos de importancia internacional

@@ -1,0 +1,16 @@
+hospital_id,nombre_hospital,region,tipo_hospital,camas_totales,camas_ocupadas,camas_disponibles,camas_uci,camas_uci_ocupadas,ventiladores,ventiladores_ocupados,personal_medico,personal_enfermeria,oxigeno_disponible_litros,medicamentos_criticos,test_rapidos_disponibles,pcr_disponibles,ultima_actualizacion
+H001,Hospital Regional Norte,Norte,Publico,350,280,70,25,20,15,10,45,120,5000,85,150,80,2024-01-31
+H002,Hospital Central Sur,Sur,Publico,420,340,80,30,25,20,15,52,150,6000,95,180,90,2024-01-31
+H003,Hospital del Este,Este,Publico,280,220,60,20,16,12,8,38,100,4000,70,120,60,2024-01-31
+H004,Hospital Occidental,Oeste,Publico,240,190,50,18,14,10,6,32,85,3500,60,100,50,2024-01-31
+H005,Hospital Metropolitano,Centro,Publico,500,410,90,40,32,25,18,65,180,8000,120,220,110,2024-01-31
+H006,Clinica San Jose,Norte,Privado,180,140,40,15,12,8,5,25,70,3000,50,90,45,2024-01-31
+H007,Clinica Santa Maria,Sur,Privado,220,175,45,18,14,10,7,30,85,3500,60,110,55,2024-01-31
+H008,Hospital Infantil,Este,Especializado,150,120,30,12,10,6,4,22,65,2500,40,80,40,2024-01-31
+H009,Hospital Geriatrico,Oeste,Especializado,120,95,25,10,8,5,3,18,55,2000,35,70,35,2024-01-31
+H010,Hospital de Trauma,Centro,Especializado,200,160,40,16,13,9,6,28,80,3000,55,100,50,2024-01-31
+H011,Hospital Rural Norte,Norte,Publico,80,60,20,6,5,3,2,12,35,1500,25,50,25,2024-01-31
+H012,Hospital Rural Sur,Sur,Publico,100,75,25,8,6,4,3,15,40,1800,30,60,30,2024-01-31
+H013,Hospital Rural Este,Este,Publico,70,55,15,5,4,2,1,10,30,1200,20,40,20,2024-01-31
+H014,Hospital Rural Oeste,Oeste,Publico,60,45,15,4,3,2,1,8,25,1000,18,35,18,2024-01-31
+H015,Hospital Rural Centro,Centro,Publico,90,70,20,7,5,3,2,14,35,1500,25,50,25,2024-01-31

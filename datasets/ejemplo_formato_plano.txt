@@ -1,0 +1,20 @@
+EJEMPLO DE DATOS EPIDEMIOLÓGICOS - FORMATO PLANO
+
+ID|EDAD|SEXO|REGION|ENFERMEDAD|FECHA_SINTOMAS|CASOS|HOSPITALIZACIONES|DEFUNCIONES
+P0001|32|M|Metropolitana|Dengue|2024-03-15|1|0|0
+P0002|45|F|Norte|COVID-19|2024-03-14|1|1|0
+P0003|28|M|Sur|Influenza|2024-03-13|1|0|0
+P0004|67|F|Este|Dengue|2024-03-12|1|1|0
+P0005|53|M|Oeste|Chikungunya|2024-03-11|1|0|0
+P0006|19|F|Central|Zika|2024-03-10|1|0|0
+P0007|41|M|Metropolitana|COVID-19|2024-03-09|1|0|0
+P0008|36|F|Norte|Dengue|2024-03-08|1|0|0
+P0009|29|M|Sur|Influenza|2024-03-07|1|0|0
+P0010|58|F|Este|Malaria|2024-03-06|1|1|0
+
+NOTAS:
+- Separador: pipe (|)
+- Codificación: UTF-8
+- Fechas: YYYY-MM-DD
+- Valores numéricos sin separadores de miles
+- Valores faltantes: campo vacío

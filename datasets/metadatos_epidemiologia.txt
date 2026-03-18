@@ -1,0 +1,164 @@
+METADATOS DE DATASETS EPIDEMIOLÓGICOS
+====================================
+
+1. 01_casos_dengue_2024.csv
+   -------------------------
+   Descripción: Casos diarios de dengue por región con variables climáticas
+   Período: Enero-Febrero 2024
+   Variables:
+     - fecha: Fecha del registro (YYYY-MM-DD)
+     - casos_confirmados: Número de casos confirmados de dengue
+     - casos_sospechosos: Número de casos sospechosos
+     - hospitalizados: Número de pacientes hospitalizados
+     - fallecidos: Número de fallecidos
+     - temperatura_promedio: Temperatura promedio del día (°C)
+     - precipitacion_mm: Precipitación en milímetros
+     - region: Región geográfica (Norte, Sur, Este, Oeste, Centro)
+
+2. 02_pacientes_covid19.csv
+   -------------------------
+   Descripción: Datos individuales de pacientes con COVID-19
+   Muestra: 50 pacientes
+   Variables:
+     - id_paciente: Identificador único del paciente
+     - edad: Edad del paciente en años
+     - sexo: Sexo biológico (M: Masculino, F: Femenino)
+     - comorbilidades: Condiciones preexistentes
+     - severidad: Nivel de severidad (1: Leve, 2: Moderado, 3: Grave, 4: Crítico)
+     - hospitalizado: 1=Hospitalizado, 0=No hospitalizado
+     - uci: 1=Requirió UCI, 0=No requirió UCI
+     - fallecido: 1=Fallecido, 0=No fallecido
+     - dias_sintomas: Días desde inicio de síntomas
+     - oxigeno_saturacion: Saturación de oxígeno en sangre (%)
+     - temperatura: Temperatura corporal (°C)
+     - region: Región de residencia
+     - vacunado: 1=Vacunado, 0=No vacunado
+
+3. 03_series_temporales_brotes.csv
+   --------------------------------
+   Descripción: Series temporales de múltiples enfermedades con variables ambientales
+   Período: Enero-Febrero 2023
+   Variables:
+     - fecha: Fecha del registro
+     - casos_dengue: Casos diarios de dengue
+     - casos_influenza: Casos diarios de influenza
+     - casos_covid19: Casos diarios de COVID-19
+     - temperatura: Temperatura promedio diaria
+     - humedad: Humedad relativa (%)
+     - precipitacion: Precipitación diaria (mm)
+     - indice_aedes: Índice de presencia del mosquito Aedes
+
+4. 04_redes_contacto_epidemiologia.csv
+   ------------------------------------
+   Descripción: Red de contactos para análisis de transmisión
+   Muestra: 50 personas con sus contactos
+   Variables:
+     - id_persona: Identificador de la persona
+     - edad: Edad en años
+     - sexo: Sexo biológico
+     - ocupacion: Ocupación principal
+     - comorbilidades: Condiciones de salud preexistentes
+     - id_contacto_1 a id_contacto_5: IDs de contactos cercanos
+     - tiempo_contacto_min: Tiempo de contacto en minutos
+     - distancia_metros: Distancia promedio durante el contacto
+     - tipo_contacto: Tipo de interacción (Trabajo, Social, etc.)
+     - probabilidad_contagio: Probabilidad estimada de contagio
+
+5. 05_modelos_prediccion_epidemiologia.csv
+   ----------------------------------------
+   Descripción: Resultados de diferentes modelos predictivos
+   Muestra: 20 modelos entrenados
+   Variables:
+     - id_modelo: Identificador del modelo
+     - fecha_entrenamiento: Fecha cuando se entrenó el modelo
+     - algoritmo: Algoritmo de machine learning usado
+     - precision: Precisión del modelo
+     - recall: Recall del modelo
+     - f1_score: Puntuación F1
+     - auc_roc: Área bajo la curva ROC
+     - mae: Error absoluto medio
+     - mse: Error cuadrático medio
+     - rmse: Raíz del error cuadrático medio
+     - tiempo_entrenamiento_seg: Tiempo de entrenamiento en segundos
+     - caracteristicas_usadas: Variables usadas como características
+     - target_variable: Variable objetivo predicha
+     - mejor_parametro: Mejor parámetro encontrado
+     - interpretabilidad: Nivel de interpretabilidad (Alta/Media/Baja)
+     - robustez: Nivel de robustez del modelo
+
+6. 03_series_temporales_influenza.csv
+   -----------------------------------
+   Descripción: Series temporales de influenza con variables climáticas
+   Período: Octubre-Noviembre 2023 (61 días)
+   Variables:
+     - fecha: Fecha del registro
+     - casos_influenza_a: Casos de influenza tipo A
+     - casos_influenza_b: Casos de influenza tipo B
+     - casos_influenza_total: Total de casos de influenza
+     - temperatura_min: Temperatura mínima del día
+     - temperatura_max: Temperatura máxima del día
+     - humedad_promedio: Humedad relativa promedio
+     - lluvia_mm: Precipitación en milímetros
+     - vacunados_estacional: Número acumulado de vacunados contra influenza
+
+7. 06_vacunacion_cobertura.csv
+   ----------------------------
+   Descripción: Cobertura de vacunación por región
+   Muestra: 10 regiones
+   Variables:
+     - region: Nombre de la región
+     - poblacion_total: Población total de la región
+     - poblacion_vacunable: Población elegible para vacunación
+     - vacunados_primera_dosis: Personas con al menos una dosis
+     - vacunados_segunda_dosis: Personas con esquema completo
+     - vacunados_refuerzo: Personas con dosis de refuerzo
+     - cobertura_primera: Porcentaje de cobertura con primera dosis
+     - cobertura_completa: Porcentaje de cobertura completa
+     - cobertura_refuerzo: Porcentaje de cobertura con refuerzo
+     - fecha_ultima_actualizacion: Fecha de última actualización
+     - centros_vacunacion: Número de centros de vacunación
+     - personal_salud: Personal de salud disponible
+     - dosis_disponibles: Dosis de vacuna disponibles
+
+8. 07_recursos_hospitalarios.csv
+   ------------------------------
+   Descripción: Recursos hospitalarios disponibles
+   Muestra: 15 hospitales
+   Variables:
+     - hospital_id: Identificador del hospital
+     - nombre_hospital: Nombre del hospital
+     - region: Región donde se encuentra
+     - tipo_hospital: Tipo (Público, Privado, Especializado)
+     - camas_totales: Número total de camas
+     - camas_ocupadas: Camas actualmente ocupadas
+     - camas_disponibles: Camas disponibles
+     - camas_uci: Camas de cuidados intensivos
+     - camas_uci_ocupadas: Camas UCI ocupadas
+     - ventiladores: Número de ventiladores
+     - ventiladores_ocupados: Ventiladores en uso
+     - personal_medico: Número de médicos
+     - personal_enfermeria: Número de enfermeros/as
+     - oxigeno_disponible_litros: Oxígeno disponible en litros
+     - medicamentos_criticos: Medicamentos críticos disponibles
+     - test_rapidos_disponibles: Tests rápidos disponibles
+     - pcr_disponibles: Tests PCR disponibles
+     - ultima_actualizacion: Fecha de última actualización
+
+USO EN EL CURSO:
+---------------
+Estos datasets están diseñados para los módulos del curso AI_EPI:
+- Módulos 1-4: Análisis exploratorio con datasets 1 y 2
+- Módulo 5: Modelos SIR con datos temporales (dataset 3)
+- Módulo 6: Modelos SEIR avanzados
+- Módulo 7: Simulación Monte Carlo
+- Módulo 8: Regresión lineal/logística
+- Módulo 9: Árboles de decisión
+- Módulo 10: Random Forest y ensemble
+- Módulos 11-16: Proyectos finales con todos los datasets
+
+NOTAS:
+------
+- Los datos son simulados para fines educativos
+- Incluyen valores faltantes intencionales para práctica de limpieza
+- Diseñados para representar patrones epidemiológicos realistas
+- Compatibles con pandas, numpy y scikit-learn
